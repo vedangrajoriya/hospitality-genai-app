@@ -1,0 +1,36 @@
+# Node/Frontend
+node_modules/
+dist/
+dist-ssr/
+build/
+.next/
+*.log
+
+# Python/Backend
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.env
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Project specific ignores
+backend/*.log
+backend/*.txt
+backend/*.json
+!backend/requirements.txt
+frontend/build_output.log

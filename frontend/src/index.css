@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@theme {
+  --color-primary: #af25f4;
+  --color-background-light: #f7f5f8;
+  --color-background-dark: #0a050d;
+  --color-accent-neon: #d400ff;
+  --color-brand-50: #f4f6f8;
+  --color-brand-100: #e4ebf1;
+  --color-brand-200: #cad6e2;
+  --color-brand-300: #a3bccc;
+  --color-brand-400: #7599b1;
+  --color-brand-500: #537d99;
+  --color-brand-600: #41637d;
+  --color-brand-700: #355067;
+  --color-brand-800: #2f4356;
+  --color-brand-900: #2a3a49;
+  --color-brand-950: #1a2530;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Space Grotesk", sans-serif;
+
+  --radius-xl: 0.75rem;
+}
+
+@utility glass {
+  background: rgba(28, 16, 34, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(175, 37, 244, 0.2);
+}
+
+@utility neon-border {
+  box-shadow: 0 0 15px rgba(175, 37, 244, 0.4);
+}
+
+@utility neon-glow {
+  &:hover {
+    box-shadow: 0 0 25px rgba(175, 37, 244, 0.6);
+  }
+}
+
+@layer base {
+
+  html,
+  body {
+    @apply bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen;
+    min-height: max(884px, 100dvh);
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(28, 16, 34, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(175, 37, 244, 0.2);
+  }
+
+  .neon-border {
+    box-shadow: 0 0 15px rgba(175, 37, 244, 0.4);
+  }
+
+  .neon-glow:hover {
+    box-shadow: 0 0 25px rgba(175, 37, 244, 0.6);
+  }
+}

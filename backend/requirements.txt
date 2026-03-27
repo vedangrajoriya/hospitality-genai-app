@@ -1,0 +1,8 @@
+fastapi==0.110.0
+uvicorn==0.28.0
+python-dotenv
+pydantic
+google-genai
+requests==2.31.0
+slowapi
+replicate

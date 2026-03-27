@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#af25f4",
+                        "background-light": "#f7f5f8",
+                        "background-dark": "#0a050d",
+                        "accent-neon": "#d400ff",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass {
+            background: rgba(28, 16, 34, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(175, 37, 244, 0.2);
+        }
+        .neon-border {
+            box-shadow: 0 0 15px rgba(175, 37, 244, 0.4);
+        }
+        .neon-glow:hover {
+            box-shadow: 0 0 25px rgba(175, 37, 244, 0.6);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<header class="flex items-center justify-between p-6 pt-12">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-gradient-to-br from-primary to-accent-neon rounded-xl flex items-center justify-center neon-border">
+<span class="material-symbols-outlined text-white">architecture</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Studio</h1>
+</div>
+<button class="size-10 rounded-full glass flex items-center justify-center border border-primary/30">
+<span class="material-symbols-outlined text-primary">account_circle</span>
+</button>
+</header>
+<main class="flex-1 px-6 space-y-8 pb-24">
+<section class="text-center space-y-2">
+<h2 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-primary to-accent-neon">Hospitality GenAI</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Design the future of luxury hospitality</p>
+</section>
+<section class="relative">
+<div class="glass rounded-2xl p-4 neon-border border-primary/40 relative overflow-hidden">
+<div class="absolute -top-10 -right-10 size-32 bg-primary/10 blur-3xl rounded-full"></div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-primary mb-2 ml-1">Concept Prompt</label>
+<textarea class="w-full bg-transparent border-none focus:ring-0 text-lg placeholder:text-slate-600 resize-none h-24" placeholder="A futuristic desert resort with glass domes..."></textarea>
+<button class="w-full mt-4 py-4 rounded-xl bg-gradient-to-r from-primary to-accent-neon text-white font-bold text-base neon-glow flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">bolt</span>
+                    Generate Concept
+                </button>
+</div>
+</section>
+<section class="grid grid-cols-1 gap-4">
+<div class="glass rounded-2xl overflow-hidden border-primary/20 flex flex-col">
+<div class="p-5 flex-1">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-sm">menu_book</span>
+<h3 class="text-sm font-bold uppercase tracking-widest text-slate-400">Architectural Narrative</h3>
+</div>
+<p class="text-slate-300 leading-relaxed text-sm">
+                        This concept explores the intersection of organic biomimicry and hyper-luxury. Featuring self-sustaining glass biomes integrated into rugged desert topography, the structure utilizes advanced thermal regulation layers.
+                    </p>
+</div>
+</div>
+<div class="glass rounded-2xl overflow-hidden border-primary/20 relative group">
+<img alt="Futuristic architectural render" class="w-full h-64 object-cover opacity-80" data-alt="High-fidelity 3D render of a futuristic glass resort in a desert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1RwpU4c6YnprxHDZwdEL_NTphvLnM6pNqLBkb4IivKvq-XWZyWzoKyyTCt-rpkkZ-3DUIXqerMERFlMWj9cs3Dtlx3_vt5beMqB6jiTbHa68PPFvmXcdj-RpS5VzFeslRGrkpZYN0hujgKmAk9tp9NSTICofNBbnEdi1W11tEfnrVVX58h_cvBJh6VuP1YUKhCVdAiVieJw8nVI7sDof3Mk3nOMEXHPsCR-aNvVO6DfsfQpnQeSg0W9cJCCuXMDZSUYk2VDWDWQY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent"></div>
+<div class="absolute top-4 right-4 flex flex-col gap-2">
+<button class="size-10 glass rounded-full flex items-center justify-center text-white border-white/10 hover:bg-primary/40">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="size-10 glass rounded-full flex items-center justify-center text-white border-white/10 hover:bg-primary/40">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<div class="absolute bottom-4 left-4">
+<span class="px-3 py-1 glass text-[10px] font-bold uppercase tracking-tighter text-primary rounded-full border border-primary/30">Concept Visualization</span>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 glass border-t border-primary/20 pb-8 pt-3 px-6 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">auto_awesome</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Studio</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Gallery</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">deployed_code</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Models</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Settings</span>
+</a>
+</nav>
+</body></html>
